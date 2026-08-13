@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif, Arial;
+}
+
+body {
+  background-color: #cfcfe6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.contenedor-principal {
+  width: 100%;
+  max-width: 500px;
+  padding: 20px;
+}
+
+.contenedor-aplicacion {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1b1b32;
+}
+
+/* Sección del input y botón de crear */
+.ingresar-tarea {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+#ingresar-tarea {
+  flex: 1;
+  padding: 10px 15px;
+  border: 2px solid #1b1b32;
+  border-radius: 5px;
+  font-size: 16px;
+  outline: none;
+}
+
+#btn-crear {
+  padding: 10px 15px;
+  background-color: #0a0a23;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+#btn-crear:hover {
+  background-color: #2a2a4e;
+}
+
+/* Elementos de la lista de tareas */
+.tarea {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f0f0f5;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  border-left: 5px solid #0a0a23;
+}
+
+/* Estado de tarea completada (tachada) */
+.tarea.completada p {
+  text-decoration: line-through;
+  color: #777777;
+}
+
+.tarea p {
+  font-size: 16px;
+  color: #1b1b32;
+  word-break: break-all;
+  margin-right: 10px;
+}
+
+/* Contenedor de botones dentro de cada tarea */
+.iconos {
+  display: flex;
+  gap: 10px;
+}
+
+.icono-completar,
+.icono-editar,
+.icono-eliminar {
+  font-size: 20px;
+  cursor: pointer;
+  transition: transform 0.1s ease;
+}
+
+.icono-completar {
+  color: #2e7d32;
+}
+
+.icono-editar {
+  color: #f57c00;
+}
+
+.icono-eliminar {
+  color: #c62828;
+}
+
+.icono-completar:hover,
+.icono-editar:hover,
+.icono-eliminar:hover {
+  transform: scale(1.15);
+}
